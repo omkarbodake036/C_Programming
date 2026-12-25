@@ -28,6 +28,18 @@ void InsertFirst(PPNODE Head , int no )
     } 
 } 
 
+////////////////////////////////////////////////////////////////////
+//
+// Function Name   : SearchFirstOcc
+// Input           : Singly Linear Linked List, Integer
+// Output          : Integer
+// Description     : Returns the position of the first occurrence
+//                   of the given element in the linked list.
+// Date            : 25/12/2026
+// Author          : Omkar Shivaji Bodake
+//
+////////////////////////////////////////////////////////////////////
+
 int SearchFirstOcc(PNODE Head , int no )
 {
     PNODE temp = NULL;
